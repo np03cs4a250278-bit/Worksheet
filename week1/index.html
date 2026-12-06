@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SportsLearn - Student Learning Resource Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER: logo on the left, navigation on the right (Flexbox) -->
+  <header>
+    <h1>SportsLearn</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#sports">Sports</a>
+      <a href="#media">Media</a>
+      <a href="#tips">Study Tips</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- MAIN LAYOUT (Grid: main + sidebar) -->
+  <div class="layout">
+
+    <main>
+
+      <!-- Intro section -->
+      <section id="home">
+        <h2>Welcome, Student!</h2>
+        <p>This platform helps beginners learn six popular sports: rules, equipment and basic skills.
+           Pick a sport below and start learning.</p>
+        <figure>
+          <img src="images/hero.jpg" onerror="this.onerror=null;this.src='images/hero.svg'" alt="Banner showing the text Learn Sports">
+          <figcaption>Figure 1: Start your sports learning journey here.</figcaption>
+        </figure>
+      </section>
+
+      <!-- Sports cards (Grid) -->
+      <section id="sports">
+        <h2>Sports Courses</h2>
+        <div class="card-grid">
+
+          <article class="card">
+            <img src="images/football.jpg" onerror="this.onerror=null;this.src='images/football.svg'" alt="Football course picture">
+            <h3>Football</h3>
+            <p>Two teams of 11 players try to score goals.</p>
+            <ul>
+              <li>Match time: 90 minutes</li>
+              <li>Skills: passing, dribbling, shooting</li>
+            </ul>
+            <a href="https://en.wikipedia.org/wiki/Association_football">Learn more</a>
+          </article>
+
+          <article class="card">
+            <img src="images/basketball.jpg" onerror="this.onerror=null;this.src='images/basketball.svg'" alt="Basketball course picture">
+            <h3>Basketball</h3>
+            <p>Two teams shoot a ball through a hoop to score points.</p>
+            <ul>
+              <li>Players on court: 5 per team</li>
+              <li>Skills: dribbling, shooting, rebounds</li>
+            </ul>
+            <a href="https://en.wikipedia.org/wiki/Basketball">Learn more</a>
+          </article>
+
+          <article class="card">
+            <img src="images/cricket.jpg" onerror="this.onerror=null;this.src='images/cricket.svg'" alt="Cricket course picture">
+            <h3>Cricket</h3>
+            <p>A bat and ball game where teams score runs.</p>
+            <ul>
+              <li>Players: 11 per team</li>
+              <li>Skills: batting, bowling, fielding</li>
+            </ul>
+            <a href="https://en.wikipedia.org/wiki/Cricket">Learn more</a>
+          </article>
+
+          <article class="card">
+            <img src="images/pickleball.jpg" onerror="this.onerror=null;this.src='images/pickleball.svg'" alt="Pickleball course picture">
+            <h3>Pickleball</h3>
+            <p>A paddle game mixing tennis, badminton and table tennis.</p>
+            <ul>
+              <li>Played as singles or doubles</li>
+              <li>Skills: serve, dink, volley</li>
+            </ul>
+            <a href="https://en.wikipedia.org/wiki/Pickleball">Learn more</a>
+          </article>
+
+          <article class="card">
+            <img src="images/badminton.jpg" onerror="this.onerror=null;this.src='images/badminton.svg'" alt="Badminton course picture">
+            <h3>Badminton</h3>
+            <p>Players hit a shuttlecock over a net with rackets.</p>
+            <ul>
+              <li>Games are played to 21 points</li>
+              <li>Skills: smash, clear, drop shot</li>
+            </ul>
+            <a href="https://en.wikipedia.org/wiki/Badminton">Learn more</a>
+          </article>
+
+          <article class="card">
+            <img src="images/hockey.jpg" onerror="this.onerror=null;this.src='images/hockey.svg'" alt="Hockey course picture">
+            <h3>Hockey</h3>
+            <p>Teams use sticks to hit a ball into the goal.</p>
+            <ul>
+              <li>Players: 11 per team</li>
+              <li>Skills: dribbling, passing, tackling</li>
+            </ul>
+            <a href="https://en.wikipedia.org/wiki/Field_hockey">Learn more</a>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Multimedia -->
+      <section id="media">
+        <h2>Watch and Listen</h2>
+        <figure>
+          <video controls width="100%" poster="images/hero.jpg">
+            <source src="media/intro.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <figcaption>Figure 2: Sample intro video about learning sports.</figcaption>
+        </figure>
+        <h3>Sports Podcast</h3>
+        <audio controls>
+          <source src="media/podcast.mp3" type="audio/mpeg">
+          Your browser does not support the audio tag.
+        </audio>
+      </section>
+
+      <!-- Study tips -->
+      <section id="tips">
+        <h2>Study Tips for Beginners</h2>
+        <ol>
+          <li>Learn the basic rules first.</li>
+          <li>Watch videos of matches.</li>
+          <li>Practise a little every day.</li>
+          <li>Ask your coach or friends for feedback.</li>
+        </ol>
+      </section>
+
+    </main>
+
+    <!-- SIDEBAR -->
+    <aside>
+      <h2>Announcements</h2>
+      <ul>
+        <li>Football trial: Friday</li>
+        <li>Cricket workshop: Next week</li>
+        <li>Badminton quiz: Monday</li>
+      </ul>
+      <h2>Quick Links</h2>
+      <ul>
+        <li><a href="#sports">All sports</a></li>
+        <li><a href="#media">Video and audio</a></li>
+        <li><a href="#tips">Study tips</a></li>
+      </ul>
+    </aside>
+
+  </div>
+
+  <!-- FOOTER (Grid) -->
+  <footer id="contact">
+    <div>
+      <h3>SportsLearn</h3>
+      <p>Student Learning Resource Platform</p>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <p>Email: info@sportslearn.example</p>
+    </div>
+    <div>
+      <h3>Copyright</h3>
+      <p>&copy; 2026 SportsLearn. Week 1 Workshop.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
